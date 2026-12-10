@@ -1,0 +1,65 @@
+# This repository adheres to the publiccode.yml standard by including this
+# metadata file that makes public software easily discoverable.
+# More info at https://github.com/publiccodeyml/publiccode.yml
+
+publiccodeYmlVersion: "0.4"
+
+name: ROvis.table
+applicationSuite: ROvis
+url: "https://github.com/rivm-syso/ROvis.table"
+landingURL: "https://rivm-syso.github.io/ROvis.table/"
+softwareVersion: "0.1.0"
+
+logo: "man/figures/logo.png"
+
+softwareType: library
+platforms:
+  - web
+
+categories:
+  - it-development
+  - data-visualization
+
+developmentStatus: stable
+
+description:
+  en:
+    shortDescription: >-
+      Accessible, Rijksoverheid-styled data tables using 'gt' and 'DT'.
+    longDescription: >
+      ROvis.table provides accessible, keyboard-navigable data tables and
+      themed table visualisations using the 'gt' and 'DT' packages,
+      following the Rijksoverheid (Dutch national government) house style
+      and accessibility guidelines. It helps developers present tabular
+      data consistently across reports and applications without
+      re-implementing Rijkshuisstijl table styling from scratch. The
+      package is part of the ROvis family and builds on the shared colour
+      palettes provided by ROvis.utils.
+    features:
+      - Rijkshuisstijl theme for 'gt' tables
+      - Accessible, keyboard-navigable 'DT' tables
+      - Consistent table styling across reports and 'shiny' apps
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
+
+organisation:
+  name: Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
+  uri: "https://www.rivm.nl"
+
+intendedAudience:
+  countries:
+    - NL
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+maintenance:
+  type: internal
+  contacts:
+    - name: ROvis team
+      email: spin@rivm.nl
+      affiliation: Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
